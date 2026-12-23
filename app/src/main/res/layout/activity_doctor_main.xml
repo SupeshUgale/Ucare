@@ -1,0 +1,188 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/doctorMainRoot"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_mint_surface_gradient">
+
+    <!-- Doctor Persistent Top Header -->
+    <LinearLayout
+        android:id="@+id/doctorTopHeader"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:background="@color/ucare_card_bg"
+        android:elevation="2dp"
+        android:orientation="vertical"
+        android:paddingHorizontal="16dp"
+        android:paddingVertical="12dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <TextView
+                    android:id="@+id/tvDoctorGreeting"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Good Morning, Dr. Sarah Jenkins"
+                    android:textColor="@color/ucare_text_primary"
+                    android:textSize="20sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/tvDoctorSpecialtyBadge"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp"
+                    android:background="@drawable/bg_pill_teal"
+                    android:paddingHorizontal="10dp"
+                    android:paddingVertical="3dp"
+                    android:text="Cardiology &amp; Geriatrics • DOC-8812"
+                    android:textColor="@color/ucare_teal_dark"
+                    android:textSize="12.5sp"
+                    android:textStyle="bold" />
+            </LinearLayout>
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnDoctorHeaderSignOut"
+                style="@style/Widget.Material3.Button.OutlinedButton"
+                android:layout_width="wrap_content"
+                android:layout_height="40dp"
+                android:insetTop="0dp"
+                android:insetBottom="0dp"
+                android:minWidth="0dp"
+                android:paddingHorizontal="10dp"
+                android:text="Sign Out"
+                android:textAllCaps="false"
+                android:textColor="@color/ucare_danger"
+                android:textSize="12.5sp"
+                android:textStyle="bold"
+                app:cornerRadius="20dp"
+                app:strokeColor="@color/ucare_danger_soft" />
+
+            <FrameLayout
+                android:id="@+id/btnDoctorNotifications"
+                android:layout_width="44dp"
+                android:layout_height="44dp"
+                android:layout_marginStart="4dp"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:clickable="true"
+                android:contentDescription="@string/notifications_cd"
+                android:focusable="true">
+
+                <ImageView
+                    android:layout_width="25dp"
+                    android:layout_height="25dp"
+                    android:layout_gravity="center"
+                    android:src="@drawable/ic_bell"
+                    app:tint="@color/ucare_text_primary" />
+
+                <TextView
+                    android:id="@+id/tvDoctorNotifBadge"
+                    android:layout_width="18dp"
+                    android:layout_height="18dp"
+                    android:layout_gravity="top|end"
+                    android:layout_marginTop="4dp"
+                    android:layout_marginEnd="4dp"
+                    android:background="@drawable/bg_pill_blue"
+                    android:backgroundTint="@color/ucare_danger"
+                    android:gravity="center"
+                    android:text="2"
+                    android:textColor="@color/white"
+                    android:textSize="10.5sp"
+                    android:textStyle="bold" />
+            </FrameLayout>
+        </LinearLayout>
+    </LinearLayout>
+
+    <View
+        android:id="@+id/doctorHeaderDivider"
+        android:layout_width="0dp"
+        android:layout_height="1dp"
+        android:background="@color/ucare_divider"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/doctorTopHeader" />
+
+    <!-- Doctor Fragment Host -->
+    <FrameLayout
+        android:id="@+id/doctorFragmentContainer"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/doctorHeaderDivider" />
+
+    <!-- Floating White Bottom Navigation Bar -->
+    <FrameLayout
+        android:id="@+id/doctorFloatingNavContainer"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="14dp"
+        android:layout_marginBottom="10dp"
+        android:background="@drawable/bg_floating_nav"
+        android:elevation="10dp"
+        android:paddingTop="4dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent">
+
+        <View
+            android:id="@+id/doctorNavIndicator"
+            android:layout_width="40dp"
+            android:layout_height="4dp"
+            android:layout_gravity="top|start"
+            android:background="@drawable/bg_gradient_primary_btn" />
+
+        <com.google.android.material.bottomnavigation.BottomNavigationView
+            android:id="@+id/doctorBottomNav"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@android:color/transparent"
+            android:minHeight="66dp"
+            app:elevation="0dp"
+            app:itemActiveIndicatorStyle="@null"
+            app:itemIconSize="24dp"
+            app:itemIconTint="@color/bottom_nav_tint"
+            app:itemTextAppearanceActive="@style/UcareBottomNavTextActive"
+            app:itemTextAppearanceInactive="@style/UcareBottomNavTextInactive"
+            app:itemTextColor="@color/bottom_nav_tint"
+            app:labelVisibilityMode="labeled"
+            app:menu="@menu/doctor_bottom_nav_menu" />
+    </FrameLayout>
+
+    <!-- Prominent Center Circular Teal (+) Quick Action Button -->
+    <com.google.android.material.floatingactionbutton.FloatingActionButton
+        android:id="@+id/fabDoctorCenterAction"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="28dp"
+        android:contentDescription="Quick Doctor Action"
+        android:elevation="14dp"
+        android:src="@drawable/ic_add"
+        app:backgroundTint="@color/ucare_teal_primary"
+        app:fabCustomSize="58dp"
+        app:layout_constraintBottom_toBottomOf="@id/doctorFloatingNavContainer"
+        app:layout_constraintEnd_toEndOf="@id/doctorFloatingNavContainer"
+        app:layout_constraintStart_toStartOf="@id/doctorFloatingNavContainer"
+        app:shapeAppearanceOverlay="@style/ShapeAppearance.Material3.Corner.Full"
+        app:tint="@color/white" />
+
+    <include
+        android:id="@+id/doctorLoadingOverlayInclude"
+        layout="@layout/view_frosted_ecg_loading" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

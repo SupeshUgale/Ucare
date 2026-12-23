@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Global Vibrant Medical Teal & Soft Mint Theme (Reference Aligned) -->
+    <color name="ucare_teal_primary">#12B8A6</color>
+    <color name="ucare_teal_dark">#0D9488</color>
+    <color name="ucare_teal_light">#2DD4BF</color>
+    <color name="ucare_teal_soft">#E6FAF7</color>
+    <color name="ucare_teal_border">#B5EFE7</color>
+
+    <!-- Complementary Pastel Medical Blue & Soft Accents -->
+    <color name="ucare_blue_primary">#12B8A6</color>
+    <color name="ucare_blue_dark">#0D9488</color>
+    <color name="ucare_blue_light">#38BDF8</color>
+    <color name="ucare_blue_soft">#EAF7FA</color>
+    <color name="ucare_blue_border">#C2EAE5</color>
+
+    <!-- Surfaces & High-Contrast Slate Typography -->
+    <color name="ucare_bg_surface">#F4FAFA</color>
+    <color name="ucare_card_bg">#FFFFFF</color>
+    <color name="ucare_card_alt">#F8FDFC</color>
+    <color name="ucare_divider">#E2F1EE</color>
+    <color name="ucare_text_primary">#1E293B</color>
+    <color name="ucare_text_secondary">#64748B</color>
+    <color name="ucare_text_muted">#94A3B8</color>
+
+    <!-- Triage & Semantic Status Colors -->
+    <color name="ucare_success">#10B981</color>
+    <color name="ucare_success_soft">#DCFCE7</color>
+    <color name="ucare_warning">#F59E0B</color>
+    <color name="ucare_warning_soft">#FEF3C7</color>
+    <color name="ucare_danger">#EF4444</color>
+    <color name="ucare_danger_dark">#DC2626</color>
+    <color name="ucare_danger_soft">#FEE2E2</color>
+
+    <!-- Wellness Tree & Gamification -->
+    <color name="ucare_tree_leaf">#10B981</color>
+    <color name="ucare_tree_glow">#2DD4BF</color>
+    <color name="ucare_tree_trunk">#78350F</color>
+    <color name="ucare_tree_withered">#D97706</color>
+    <color name="ucare_gold_badge">#D97706</color>
+    <color name="ucare_gold_soft">#FEF3C7</color>
+
+    <!-- Pastel Category Tints -->
+    <color name="ucare_lavender_soft">#F3E8FF</color>
+    <color name="ucare_lavender_tint">#7C3AED</color>
+    <color name="ucare_shimmer_base">#E6F4F2</color>
+    <color name="ucare_shimmer_highlight">#F7FCFB</color>
+</resources>

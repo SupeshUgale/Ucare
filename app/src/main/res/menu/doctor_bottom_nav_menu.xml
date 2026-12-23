@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_doc_home"
+        android:icon="@drawable/ic_home"
+        android:title="Home" />
+    <item
+        android:id="@+id/nav_doc_triage"
+        android:icon="@drawable/ic_patients_group"
+        android:title="Triage" />
+    <item
+        android:id="@+id/nav_doc_placeholder"
+        android:enabled="false"
+        android:title="" />
+    <item
+        android:id="@+id/nav_doc_appointments"
+        android:icon="@drawable/ic_calendar"
+        android:title="Calls" />
+    <item
+        android:id="@+id/nav_doc_prescribe"
+        android:icon="@drawable/ic_prescribe"
+        android:title="Prescribe" />
+</menu>

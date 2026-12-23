@@ -1,0 +1,67 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Base.Theme.Ucare" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/ucare_blue_primary</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorPrimaryContainer">@color/ucare_blue_soft</item>
+        <item name="colorOnPrimaryContainer">@color/ucare_blue_dark</item>
+        <item name="colorSecondary">@color/ucare_teal_primary</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <item name="colorSecondaryContainer">@color/ucare_teal_soft</item>
+        <item name="colorOnSecondaryContainer">@color/ucare_teal_dark</item>
+        <item name="android:colorBackground">@color/ucare_bg_surface</item>
+        <item name="colorSurface">@color/ucare_card_bg</item>
+        <item name="colorOnSurface">@color/ucare_text_primary</item>
+        <item name="colorSurfaceVariant">@color/ucare_card_alt</item>
+        <item name="colorOnSurfaceVariant">@color/ucare_text_secondary</item>
+        <item name="colorError">@color/ucare_danger</item>
+        <item name="android:statusBarColor">@color/ucare_card_bg</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:navigationBarColor">@color/ucare_card_bg</item>
+    </style>
+
+    <style name="Theme.Ucare" parent="Base.Theme.Ucare" />
+
+    <style name="UcareCard" parent="Widget.Material3.CardView.Elevated">
+        <item name="cardCornerRadius">22dp</item>
+        <item name="cardElevation">4dp</item>
+        <item name="cardBackgroundColor">@color/ucare_card_bg</item>
+        <item name="strokeColor">@color/ucare_divider</item>
+        <item name="strokeWidth">1dp</item>
+        <item name="android:stateListAnimator">@animator/card_press_lift</item>
+        <item name="rippleColor">@color/ucare_teal_soft</item>
+    </style>
+
+    <style name="UcarePrimaryButton" parent="Widget.Material3.Button">
+        <item name="cornerRadius">16dp</item>
+        <item name="android:minHeight">52dp</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="backgroundTint">@color/ucare_blue_primary</item>
+        <item name="rippleColor">@color/ucare_teal_light</item>
+        <item name="android:textColor">@color/white</item>
+    </style>
+
+    <style name="UcareTealButton" parent="Widget.Material3.Button">
+        <item name="cornerRadius">16dp</item>
+        <item name="android:minHeight">52dp</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="backgroundTint">@color/ucare_teal_primary</item>
+        <item name="rippleColor">@color/ucare_blue_light</item>
+        <item name="android:textColor">@color/white</item>
+    </style>
+
+    <style name="UcareModalAnimation">
+        <item name="android:windowEnterAnimation">@anim/modal_slide_up_enter</item>
+        <item name="android:windowExitAnimation">@anim/modal_slide_down_exit</item>
+    </style>
+
+    <style name="UcareBottomNavTextActive" parent="TextAppearance.Material3.LabelMedium">
+        <item name="android:textSize">13sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="UcareBottomNavTextInactive" parent="TextAppearance.Material3.LabelMedium">
+        <item name="android:textSize">12sp</item>
+    </style>
+</resources>

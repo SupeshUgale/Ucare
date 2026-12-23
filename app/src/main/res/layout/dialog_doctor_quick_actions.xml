@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@color/ucare_card_bg"
+    android:orientation="vertical"
+    android:padding="20dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Doctor Quick Actions"
+        android:textColor="@color/ucare_text_primary"
+        android:textSize="21sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:text="Respond to high-risk alerts, issue prescriptions, or start a call."
+        android:textColor="@color/ucare_text_secondary"
+        android:textSize="14.5sp" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnDocQuickPrescribe"
+        style="@style/UcareTealButton"
+        android:layout_width="match_parent"
+        android:layout_height="52dp"
+        android:layout_marginTop="14dp"
+        android:text="Assign E-Prescription &amp; Routine"
+        android:textAllCaps="false"
+        app:icon="@drawable/ic_prescribe"
+        app:iconGravity="textStart" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnDocQuickVideo"
+        style="@style/Widget.Material3.Button.OutlinedButton"
+        android:layout_width="match_parent"
+        android:layout_height="52dp"
+        android:layout_marginTop="10dp"
+        android:text="Start Urgent Video Consultation"
+        android:textAllCaps="false"
+        android:textColor="@color/ucare_teal_dark"
+        android:textSize="15.5sp"
+        android:textStyle="bold"
+        app:cornerRadius="16dp"
+        app:icon="@drawable/ic_video_call"
+        app:iconGravity="textStart"
+        app:iconTint="@color/ucare_teal_dark"
+        app:strokeColor="@color/ucare_teal_border" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnDocQuickTriageRed"
+        android:layout_width="match_parent"
+        android:layout_height="52dp"
+        android:layout_marginTop="10dp"
+        android:backgroundTint="@color/ucare_danger"
+        android:text="Review High-Risk Red Alerts"
+        android:textAllCaps="false"
+        android:textColor="@color/white"
+        android:textSize="15.5sp"
+        android:textStyle="bold"
+        app:cornerRadius="16dp"
+        app:icon="@drawable/ic_sos"
+        app:iconGravity="textStart"
+        app:iconTint="@color/white" />
+</LinearLayout>

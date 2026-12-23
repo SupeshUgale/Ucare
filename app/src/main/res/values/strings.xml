@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">UCARE</string>
+    <string name="app_subtitle">Smart Medication &amp; Wellness</string>
+
+    <!-- Bottom Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_routine">Routine</string>
+    <string name="nav_scanner">Scanner</string>
+    <string name="nav_chat">Care Chat</string>
+    <string name="nav_profile">Profile</string>
+
+    <!-- Accessibility & Header -->
+    <string name="voice_mode">Voice</string>
+    <string name="large_text_mode">Aa+</string>
+    <string name="notifications_cd">Notifications</string>
+    <string name="tts_speak_medicine_cd">Read medicine details aloud</string>
+    <string name="sos_button_label">SOS</string>
+    <string name="sos_button_cd">Emergency SOS alert button</string>
+</resources>

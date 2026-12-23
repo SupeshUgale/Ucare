@@ -1,0 +1,20 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Keep high-contrast medical-blue, teal, and white elderly-friendly palette consistent -->
+    <style name="Base.Theme.Ucare" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/ucare_blue_primary</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorPrimaryContainer">@color/ucare_blue_soft</item>
+        <item name="colorOnPrimaryContainer">@color/ucare_blue_dark</item>
+        <item name="colorSecondary">@color/ucare_teal_primary</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <item name="colorSecondaryContainer">@color/ucare_teal_soft</item>
+        <item name="colorOnSecondaryContainer">@color/ucare_teal_dark</item>
+        <item name="android:colorBackground">@color/ucare_bg_surface</item>
+        <item name="colorSurface">@color/ucare_card_bg</item>
+        <item name="colorOnSurface">@color/ucare_text_primary</item>
+        <item name="colorError">@color/ucare_danger</item>
+        <item name="android:statusBarColor">@color/ucare_card_bg</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:navigationBarColor">@color/ucare_card_bg</item>
+    </style>
+</resources>

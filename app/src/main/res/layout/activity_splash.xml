@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/splashRoot"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_splash_gradient">
+
+    <com.example.ucare.ui.custom.MedicalParticlesBackgroundView
+        android:id="@+id/splashParticles"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:tag="splash"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <!-- Centered UCARE Logo Cluster with Expanding Heartbeat Glow Rings -->
+    <LinearLayout
+        android:id="@+id/splashBrandCluster"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:clipChildren="false"
+        android:clipToPadding="false"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:padding="24dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.44">
+
+        <FrameLayout
+            android:layout_width="172dp"
+            android:layout_height="172dp"
+            android:clipChildren="false">
+
+            <View
+                android:id="@+id/pulseRingOuter"
+                android:layout_width="124dp"
+                android:layout_height="124dp"
+                android:layout_gravity="center"
+                android:alpha="0"
+                android:background="@drawable/bg_pulse_ring" />
+
+            <View
+                android:id="@+id/pulseRingInner"
+                android:layout_width="124dp"
+                android:layout_height="124dp"
+                android:layout_gravity="center"
+                android:alpha="0"
+                android:background="@drawable/bg_pulse_ring" />
+
+            <FrameLayout
+                android:id="@+id/logoBadgeContainer"
+                android:layout_width="124dp"
+                android:layout_height="124dp"
+                android:layout_gravity="center"
+                android:background="@drawable/bg_pulse_ring">
+
+                <ImageView
+                    android:id="@+id/ivSplashLogo"
+                    android:layout_width="86dp"
+                    android:layout_height="86dp"
+                    android:layout_gravity="center"
+                    android:contentDescription="UCARE heart in hands logo"
+                    android:src="@drawable/ic_ucare_heart_hands" />
+            </FrameLayout>
+        </FrameLayout>
+
+        <TextView
+            android:id="@+id/tvSplashWordmark"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:letterSpacing="0.14"
+            android:text="UCARE"
+            android:textColor="@color/white"
+            android:textSize="38sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/tvSplashTagline"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:alpha="0"
+            android:gravity="center"
+            android:paddingHorizontal="24dp"
+            android:text="Smart Medication Adherence &amp; Gamified Wellness"
+            android:textColor="#E0F2FE"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
+        <com.example.ucare.ui.custom.EcgWaveView
+            android:id="@+id/splashEcgWave"
+            android:layout_width="210dp"
+            android:layout_height="44dp"
+            android:layout_marginTop="18dp" />
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
